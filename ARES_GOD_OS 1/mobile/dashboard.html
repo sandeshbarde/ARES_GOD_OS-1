@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ARES Dashboard</title>
+
+<link rel="stylesheet" href="dashboard.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+
+</head>
+
+
+<body>
+
+
+<div class="topbar">
+
+ARES CONTROL PANEL
+
+</div>
+
+
+<!-- ARC REACTOR -->
+
+<div class="reactor-container">
+
+<div id="reactor"></div>
+
+<div class="status">
+
+ONLINE
+
+</div>
+
+</div>
+
+
+<!-- QUICK ACTIONS -->
+
+<div class="actions">
+
+<button onclick="sendCommand('open chrome')">
+
+OPEN BROWSER
+
+</button>
+
+
+<button onclick="sendCommand('open youtube')">
+
+YOUTUBE
+
+</button>
+
+
+<button onclick="sendCommand('turn on light')">
+
+LIGHT ON
+
+</button>
+
+
+<button onclick="sendCommand('turn off light')">
+
+LIGHT OFF
+
+</button>
+
+
+<button onclick="sendCommand('shutdown pc')">
+
+SHUTDOWN
+
+</button>
+
+
+<button onclick="sendCommand('system status')">
+
+STATUS
+
+</button>
+
+</div>
+
+
+
+<!-- SYSTEM INFO -->
+
+<div class="info">
+
+<div class="card">
+
+CPU
+<h2 id="cpu">--</h2>
+
+</div>
+
+
+<div class="card">
+
+RAM
+<h2 id="ram">--</h2>
+
+</div>
+
+
+<div class="card">
+
+TEMP
+<h2 id="temp">33°</h2>
+
+</div>
+
+</div>
+
+
+
+<!-- CHAT PANEL -->
+
+<div class="chat">
+
+<input id="message" placeholder="Ask ARES...">
+
+<button onclick="chat()">
+
+SEND
+
+</button>
+
+</div>
+
+
+<div id="messages"></div>
+
+
+
+<script src="reactor_mobile.js"></script>
+
+<script src="dashboard.js"></script>
+
+
+</body>
+
+</html>

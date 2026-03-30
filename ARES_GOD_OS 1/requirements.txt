@@ -1,0 +1,13 @@
+openai
+python-dotenv
+speechrecognition
+pyaudio
+edge-tts
+elevenlabs
+asyncio
+opencv-python
+face-recognition
+flask
+websockets
+rich
+numpy

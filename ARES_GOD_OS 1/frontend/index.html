@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<title>ARES HUD</title>
+
+<link rel="stylesheet" href="hud.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+
+</head>
+
+<body>
+
+<div class="hud">
+
+<!-- LEFT PANEL -->
+<div class="left-panel">
+
+<div class="date-circle">
+
+<div class="inner">
+
+<h2>JUNE</h2>
+<h1>06</h1>
+
+</div>
+
+</div>
+
+<div class="stats">
+
+<p>CPU: 42%</p>
+<p>RAM: 68%</p>
+<p>Storage Free: 66GB</p>
+
+</div>
+
+</div>
+
+
+<!-- CENTER CORE -->
+<div class="center-panel">
+
+<div id="reactor"></div>
+
+<h1 class="ai-name">ARES</h1>
+
+<div class="controls">
+
+<button onclick="startAI()">ACTIVATE</button>
+
+</div>
+
+</div>
+
+
+<!-- RIGHT PANEL -->
+<div class="right-panel">
+
+<div class="weather">
+
+<h2>33°</h2>
+
+<p>Atmospheric Analysis</p>
+
+</div>
+
+<div class="apps">
+
+<p>Chrome</p>
+<p>VS Code</p>
+<p>YouTube</p>
+<p>Spotify</p>
+
+</div>
+
+</div>
+
+
+</div>
+
+
+<script src="reactor.js"></script>
+<script src="app.js"></script>
+
+</body>
+
+</html>

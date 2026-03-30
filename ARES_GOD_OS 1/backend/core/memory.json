@@ -1,0 +1,30 @@
+{
+    "user_preferences": {
+        "theme": "dark"
+    },
+
+    "conversation_history": [
+
+        {
+            "time": "2026-03-26 12:00",
+            "user": "hello",
+            "ai": "Hello, I am ARES"
+        }
+
+    ],
+
+    "learned_facts": {
+
+        "favorite_language": "python"
+
+    },
+
+    "tasks": [
+
+        {
+            "task": "study at 8pm",
+            "status": "pending"
+        }
+
+    ]
+}
